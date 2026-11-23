@@ -1,3 +1,31 @@
+# Phase 3 — Formula Reference
+
+| Concept | Formula |
+|---|---|
+| 2D Dot Product | `a · b = aₓbₓ + aᵧbᵧ` |
+| 3D Dot Product | `a · b = aₓbₓ + aᵧbᵧ + a_zb_z` |
+| n-Dimensional Dot Product | `a · b = Σ aᵢbᵢ` |
+| Geometric Dot Product | `a · b = |a||b|cos(θ)` |
+| Magnitude of a Vector | `|a| = √(a₁² + a₂² + ... + aₙ²)` |
+| Orthogonal Vectors | `a · b = 0` |
+| Vector Projection | `projₐ(b) = (a · b / |a|²)a` |
+| Scalar Projection | `compₐ(b) = (a · b) / |a|` |
+| Parallel Component | `b_parallel = projₐ(b)` |
+| Perpendicular Component | `b_perpendicular = b - projₐ(b)` |
+| Orthogonal Decomposition | `b = b_parallel + b_perpendicular` |
+| Cauchy–Schwarz Inequality | `|a · b| ≤ |a||b|` |
+| Triangle Inequality | `|a + b| ≤ |a| + |b|` |
+| Cosine Similarity | `(a · b) / (|a||b|)` |
+
+## Important Conditions
+
+- Vector projection requires `a ≠ 0`.
+- Scalar projection requires `a ≠ 0`.
+- Cosine similarity requires `a ≠ 0` and `b ≠ 0`.
+- Orthogonal nonzero vectors have a 90° angle.
+- The zero vector has no defined direction.
+
+
 # stock-analysis
 ---
 
